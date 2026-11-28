@@ -1,0 +1,30 @@
+{
+  "id": "6b019712e0b5cca158bba71f",
+  "game": "POCKET",
+  "format": "CUSTOM",
+  "name": "Yosh Triple Deck Tournament #29 (Rp 800.000)",
+  "date": "2026-11-27T12:00:00.000Z",
+  "players": 90,
+  "organizer": {
+    "id": 1933,
+    "name": "Yosh Gaming"
+  },
+  "decklists": true,
+  "multideck": true,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 5,
+      "mode": "BO3"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_ELIMINATION",
+      "rounds": 7,
+      "mode": "BO3"
+    }
+  ]
+}
