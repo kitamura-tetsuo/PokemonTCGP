@@ -1,0 +1,30 @@
+{
+  "id": "6b0b655dada8eea1c94d5249",
+  "game": "POCKET",
+  "format": "CUSTOM",
+  "name": "Dragon Type Only Tourney (No Megas Allowed)",
+  "date": "2026-11-29T01:45:00.000Z",
+  "players": 8,
+  "organizer": {
+    "id": 2785,
+    "name": "Flutter Festival"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 4,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO1"
+    }
+  ]
+}
