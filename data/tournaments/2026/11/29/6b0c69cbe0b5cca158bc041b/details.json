@@ -1,0 +1,30 @@
+{
+  "id": "6b0c69cbe0b5cca158bc041b",
+  "game": "POCKET",
+  "format": null,
+  "name": "TBC-Xastur x Knowtice War Games #13-$10 + FA",
+  "date": "2026-11-29T21:45:00.000Z",
+  "players": 94,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": true,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 7,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
