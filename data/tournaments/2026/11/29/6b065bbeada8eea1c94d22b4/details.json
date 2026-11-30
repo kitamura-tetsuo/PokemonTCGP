@@ -1,0 +1,30 @@
+{
+  "id": "6b065bbeada8eea1c94d22b4",
+  "game": "POCKET",
+  "format": null,
+  "name": "Women\u2019s League Pocket #21 | FA Rika",
+  "date": "2026-11-29T23:00:00.000Z",
+  "players": 14,
+  "organizer": {
+    "id": 30,
+    "name": "The Underground"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 4,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO1"
+    }
+  ]
+}
