@@ -1,0 +1,30 @@
+{
+  "id": "6affa0602b9e244e6cee5c62",
+  "game": "POCKET",
+  "format": null,
+  "name": "The TCGP Arena X The Underground #11| Prizing $100",
+  "date": "2026-11-30T17:00:00.000Z",
+  "players": 233,
+  "organizer": {
+    "id": 2320,
+    "name": "TCG Grand Trainers"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 8,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
