@@ -1,0 +1,51 @@
+{
+  "id": "6b06f063e0b5cca158bbd25e",
+  "game": "POCKET",
+  "format": "CUSTOM",
+  "name": "\ud83d\udc26\u200d\ud83d\udd25 CHAMPIONS GALAR \u2022 Edi\u00e7\u00e3o 13\u2022 Prize R$100 BRL",
+  "date": "2026-11-28T00:00:00.000Z",
+  "players": 6,
+  "organizer": {
+    "id": 2442,
+    "name": "TEAM GALAR"
+  },
+  "decklists": false,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ],
+  "bannedCards": [
+    {
+      "name": "Lucky Ice Pop",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Garchomp",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Hydreigon",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Magcargo",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Darkrai",
+      "set": null,
+      "number": null
+    }
+  ]
+}

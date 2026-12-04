@@ -1,0 +1,30 @@
+{
+  "id": "6b1208f5ada8eea1c94d892e",
+  "game": "POCKET",
+  "format": null,
+  "name": "\ud83d\ude08\u00d8M#\ud83d\udc7f Xastur\u2019s Ranked Relief Rendezvou (3\u00d72\u2b50)",
+  "date": "2026-12-04T03:08:00.000Z",
+  "players": 37,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": true,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
