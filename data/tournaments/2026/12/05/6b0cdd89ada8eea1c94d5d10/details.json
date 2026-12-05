@@ -1,0 +1,55 @@
+{
+  "id": "6b0cdd89ada8eea1c94d5d10",
+  "game": "POCKET",
+  "format": "CUSTOM",
+  "name": "Tridumb Magnet Cubed \ud83e\uddf2\u26a1| FA Clemont Prize",
+  "date": "2026-12-05T10:45:00.000Z",
+  "players": 10,
+  "organizer": {
+    "id": 2381,
+    "name": "The Pocket Hub"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 4,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ],
+  "bannedCards": [
+    {
+      "name": "Magnezone",
+      "set": "A2",
+      "number": "53"
+    },
+    {
+      "name": "Magnezone",
+      "set": "A2a",
+      "number": "55"
+    },
+    {
+      "name": "Magnezone",
+      "set": "B1a",
+      "number": "26"
+    },
+    {
+      "name": "Magnezone",
+      "set": "A4b",
+      "number": "137"
+    }
+  ],
+  "specialRules": [
+    "1PRIZE"
+  ]
+}

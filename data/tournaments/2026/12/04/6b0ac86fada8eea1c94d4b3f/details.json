@@ -1,0 +1,30 @@
+{
+  "id": "6b0ac86fada8eea1c94d4b3f",
+  "game": "POCKET",
+  "format": "CUSTOM",
+  "name": "Yosh Draft Tournament #30 ( Rp 700.000+ )",
+  "date": "2026-12-04T12:00:00.000Z",
+  "players": 81,
+  "organizer": {
+    "id": 1933,
+    "name": "Yosh Gaming"
+  },
+  "decklists": true,
+  "multideck": true,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 8,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_ELIMINATION",
+      "rounds": 7,
+      "mode": "BO3"
+    }
+  ]
+}
