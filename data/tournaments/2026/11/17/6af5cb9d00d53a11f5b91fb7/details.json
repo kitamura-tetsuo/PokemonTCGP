@@ -1,0 +1,30 @@
+{
+  "id": "6af5cb9d00d53a11f5b91fb7",
+  "game": "POCKET",
+  "format": null,
+  "name": "\ud83d\udc26\u200d\ud83d\udd25 GALAR TRIPLE  STRATEGY",
+  "date": "2026-11-17T00:00:00.000Z",
+  "players": 26,
+  "organizer": {
+    "id": 2442,
+    "name": "TEAM GALAR"
+  },
+  "decklists": true,
+  "multideck": true,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO3"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO5"
+    }
+  ]
+}

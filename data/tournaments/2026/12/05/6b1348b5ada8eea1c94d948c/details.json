@@ -1,0 +1,30 @@
+{
+  "id": "6b1348b5ada8eea1c94d948c",
+  "game": "POCKET",
+  "format": null,
+  "name": "Icetea hometown pocket 30$",
+  "date": "2026-12-05T22:35:00.000Z",
+  "players": 68,
+  "organizer": {
+    "id": 2499,
+    "name": "Icetea Hometown"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}

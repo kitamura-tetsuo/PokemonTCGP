@@ -1,0 +1,57 @@
+{
+  "id": "6af6267d00d53a11f5b92495",
+  "game": "POCKET",
+  "format": "CUSTOM",
+  "name": "Digimonstre Masters (II) \ud83c\udfc6",
+  "date": "2026-11-17T18:00:00.000Z",
+  "players": 17,
+  "organizer": {
+    "id": 371,
+    "name": "Dodo's tournament"
+  },
+  "decklists": true,
+  "multideck": true,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO5"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_ELIMINATION",
+      "rounds": 2,
+      "mode": "BO5"
+    }
+  ],
+  "bannedCards": [
+    {
+      "name": "Hydreigon",
+      "set": "B1",
+      "number": null
+    },
+    {
+      "name": "Darkrai",
+      "set": "B2b",
+      "number": null
+    },
+    {
+      "name": "Lucky Ice Pop",
+      "set": "B2",
+      "number": null
+    },
+    {
+      "name": "Oricorio",
+      "set": "A3",
+      "number": null
+    },
+    {
+      "name": "Umbreon",
+      "set": "C1",
+      "number": null
+    }
+  ]
+}

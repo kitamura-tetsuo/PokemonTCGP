@@ -1,0 +1,194 @@
+[
+  {
+    "round": 1,
+    "phase": 1,
+    "table": 1,
+    "winner": 0,
+    "games": {},
+    "bans": {
+      "p1": [
+        "1"
+      ],
+      "p2": [
+        "1"
+      ]
+    },
+    "player1": "maximusale",
+    "player2": "bruno_mcdonald"
+  },
+  {
+    "round": 1,
+    "phase": 1,
+    "table": 2,
+    "winner": 0,
+    "games": {},
+    "player1": "henri_batima",
+    "player2": "ayolosss",
+    "bans": {}
+  },
+  {
+    "round": 2,
+    "phase": 1,
+    "table": 1,
+    "winner": 0,
+    "games": {},
+    "player1": "bruno_mcdonald",
+    "player2": "ayolosss",
+    "bans": {}
+  },
+  {
+    "round": 2,
+    "phase": 1,
+    "table": 2,
+    "winner": 0,
+    "games": {},
+    "player1": "maximusale",
+    "player2": "henri_batima",
+    "bans": {}
+  },
+  {
+    "round": 3,
+    "phase": 1,
+    "table": 1,
+    "winner": 0,
+    "games": {},
+    "player1": "maximusale",
+    "player2": "ayolosss",
+    "bans": {}
+  },
+  {
+    "round": 3,
+    "phase": 1,
+    "table": 2,
+    "winner": 0,
+    "games": {},
+    "player1": "bruno_mcdonald",
+    "player2": "henri_batima",
+    "bans": {}
+  },
+  {
+    "round": 4,
+    "phase": 1,
+    "table": 1,
+    "winner": "bruno_mcdonald",
+    "games": {},
+    "player1": "bruno_mcdonald",
+    "bans": {}
+  },
+  {
+    "round": 4,
+    "phase": 1,
+    "table": 2,
+    "winner": "ayolosss",
+    "games": {},
+    "player1": "ayolosss",
+    "bans": {}
+  },
+  {
+    "round": 4,
+    "phase": 1,
+    "table": 3,
+    "winner": "henri_batima",
+    "games": {},
+    "player1": "henri_batima",
+    "bans": {}
+  },
+  {
+    "round": 4,
+    "phase": 1,
+    "table": 4,
+    "winner": "maximusale",
+    "games": {},
+    "player1": "maximusale",
+    "bans": {}
+  },
+  {
+    "round": 5,
+    "phase": 2,
+    "table": 1,
+    "winner": "bruno_mcdonald",
+    "games": {
+      "1": {
+        "p2deck": "1",
+        "p1deck": "3",
+        "winner": "henri_batima"
+      },
+      "2": {
+        "p2deck": "1",
+        "p1deck": "1",
+        "winner": "bruno_mcdonald"
+      },
+      "3": {
+        "p2deck": "2",
+        "p1deck": "1",
+        "winner": "bruno_mcdonald"
+      }
+    },
+    "bans": {
+      "p1": [
+        "2"
+      ],
+      "p2": [
+        "3"
+      ]
+    },
+    "player1": "henri_batima",
+    "player2": "bruno_mcdonald"
+  },
+  {
+    "round": 5,
+    "phase": 2,
+    "table": 2,
+    "winner": "ayolosss",
+    "games": {
+      "1": {
+        "p2deck": "2",
+        "p1deck": "3",
+        "winner": "ayolosss"
+      },
+      "2": {
+        "p2deck": "3",
+        "p1deck": "3",
+        "winner": "ayolosss"
+      }
+    },
+    "bans": {
+      "p1": [
+        "1"
+      ],
+      "p2": [
+        "1"
+      ]
+    },
+    "player1": "maximusale",
+    "player2": "ayolosss"
+  },
+  {
+    "round": 6,
+    "phase": 2,
+    "table": 1,
+    "winner": "bruno_mcdonald",
+    "games": {
+      "1": {
+        "p2deck": "3",
+        "p1deck": "1",
+        "winner": "bruno_mcdonald"
+      },
+      "2": {
+        "p1deck": "2",
+        "p2deck": "3",
+        "winner": "bruno_mcdonald"
+      }
+    },
+    "bans": {
+      "p1": [
+        "3"
+      ],
+      "p2": [
+        "2"
+      ]
+    },
+    "player1": "bruno_mcdonald",
+    "player2": "ayolosss"
+  }
+]

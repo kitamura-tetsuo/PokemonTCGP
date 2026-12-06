@@ -1,0 +1,30 @@
+{
+  "id": "6b0f831cada8eea1c94d7417",
+  "game": "POCKET",
+  "format": null,
+  "name": "King Diaz tournament(FA prize)",
+  "date": "2026-12-06T12:00:00.000Z",
+  "players": 18,
+  "organizer": {
+    "id": 2875,
+    "name": "Mega Diaz EX"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_ELIMINATION",
+      "rounds": 6,
+      "mode": "BO3"
+    }
+  ]
+}
