@@ -1,0 +1,177 @@
+{
+  "id": "6b0cf627e0b5cca158bc0951",
+  "game": "POCKET",
+  "format": null,
+  "name": "INVE 1-Year Anni \"SE\" FORMAT (FA Oak Prize)",
+  "date": "2026-12-05T20:00:00.000Z",
+  "players": 19,
+  "organizer": {
+    "id": 2699,
+    "name": "It\u2019s Not Very Effective\u2026"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 5,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_ELIMINATION",
+      "rounds": 3,
+      "mode": "BO3"
+    }
+  ],
+  "bannedCards": [
+    {
+      "name": "Baxcalibur",
+      "set": "B2a",
+      "number": "36"
+    },
+    {
+      "name": "Chingling",
+      "set": "B1",
+      "number": "109"
+    },
+    {
+      "name": "Darkrai",
+      "set": "B2b",
+      "number": "40"
+    },
+    {
+      "name": "Darkrai EX",
+      "set": "A2",
+      "number": "110"
+    },
+    {
+      "name": "Dragonair",
+      "set": "B4",
+      "number": "117"
+    },
+    {
+      "name": "Entei EX",
+      "set": "A4a",
+      "number": "10"
+    },
+    {
+      "name": "Greninja",
+      "set": "A1",
+      "number": "89"
+    },
+    {
+      "name": "Hoopa EX",
+      "set": "B4",
+      "number": "103"
+    },
+    {
+      "name": "Hydreigon",
+      "set": "B1",
+      "number": "157"
+    },
+    {
+      "name": "Indeedee EX",
+      "set": "B1",
+      "number": "121"
+    },
+    {
+      "name": "Magneton",
+      "set": "A4b",
+      "number": "135"
+    },
+    {
+      "name": "Mega Absol EX",
+      "set": "B1",
+      "number": "151"
+    },
+    {
+      "name": "Mega Altaria EX",
+      "set": "B1",
+      "number": "102"
+    },
+    {
+      "name": "Mega Blaziken EX",
+      "set": "B1",
+      "number": "36"
+    },
+    {
+      "name": "Mega Charizard Y EX",
+      "set": "B1a",
+      "number": "14"
+    },
+    {
+      "name": "Mega Diancie EX",
+      "set": "B3b",
+      "number": "32"
+    },
+    {
+      "name": "Mega Lucario EX",
+      "set": "B3",
+      "number": "81"
+    },
+    {
+      "name": "Mega Manectric EX",
+      "set": "B2b",
+      "number": "27"
+    },
+    {
+      "name": "Mega Sableye EX",
+      "set": "B3b",
+      "number": "41"
+    },
+    {
+      "name": "Mega Sceptile EX",
+      "set": "B3",
+      "number": "8"
+    },
+    {
+      "name": "Mega Sharpedo EX",
+      "set": "B4",
+      "number": "35"
+    },
+    {
+      "name": "Milotic EX",
+      "set": "B3b",
+      "number": "15"
+    },
+    {
+      "name": "Miraidon EX",
+      "set": "B3a",
+      "number": "19"
+    },
+    {
+      "name": "Oricorio",
+      "set": "A3",
+      "number": "66"
+    },
+    {
+      "name": "Suicune EX",
+      "set": "A4a",
+      "number": "20"
+    },
+    {
+      "name": "Vespiquen ex",
+      "set": "B4",
+      "number": "11"
+    },
+    {
+      "name": "Light Ball",
+      "set": "C1",
+      "number": "124"
+    },
+    {
+      "name": "Lucky Ice Pop",
+      "set": "B2",
+      "number": "145"
+    },
+    {
+      "name": "Bibarel EX",
+      "set": "A2b",
+      "number": "65"
+    }
+  ]
+}
