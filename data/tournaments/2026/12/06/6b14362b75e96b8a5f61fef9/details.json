@@ -1,0 +1,30 @@
+{
+  "id": "6b14362b75e96b8a5f61fef9",
+  "game": "POCKET",
+  "format": null,
+  "name": "\u2744\ufe0f TBC \u00d7 \u00d8M# | The AfterMads: Allinvitational\ud83d\udd25",
+  "date": "2026-12-06T20:10:00.000Z",
+  "players": 43,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 5,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
