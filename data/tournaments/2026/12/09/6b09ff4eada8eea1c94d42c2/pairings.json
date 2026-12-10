@@ -1,0 +1,459 @@
+[
+  {
+    "round": 1,
+    "phase": 1,
+    "table": 1,
+    "winner": "bruno_mcdonald",
+    "games": {
+      "1": {
+        "p1deck": "2",
+        "p2deck": "1",
+        "winner": "bruno_mcdonald"
+      },
+      "2": {
+        "p1deck": "1",
+        "p2deck": "1",
+        "winner": "bruno_mcdonald"
+      }
+    },
+    "player1": "bruno_mcdonald",
+    "player2": "niev"
+  },
+  {
+    "round": 1,
+    "phase": 1,
+    "table": 2,
+    "winner": "rod072",
+    "games": {
+      "1": {
+        "p1deck": "2",
+        "p2deck": "1",
+        "winner": "rod072"
+      },
+      "2": {
+        "p1deck": "1",
+        "p2deck": "1",
+        "winner": "resul"
+      },
+      "3": {
+        "p1deck": "2",
+        "p2deck": "2",
+        "winner": "rod072"
+      }
+    },
+    "player1": "rod072",
+    "player2": "resul"
+  },
+  {
+    "round": 1,
+    "phase": 1,
+    "table": 3,
+    "winner": "iromm",
+    "games": {
+      "1": {
+        "p2deck": "1",
+        "p1deck": "2",
+        "winner": "iromm"
+      },
+      "2": {
+        "p2deck": "2",
+        "p1deck": "1",
+        "winner": "leotcgbr"
+      },
+      "3": {
+        "p2deck": "2",
+        "p1deck": "2",
+        "winner": "iromm"
+      }
+    },
+    "player1": "leotcgbr",
+    "player2": "iromm"
+  },
+  {
+    "round": 1,
+    "phase": 1,
+    "table": 4,
+    "winner": "abnermoyai",
+    "games": {
+      "1": {
+        "p2deck": "1",
+        "p1deck": "1",
+        "winner": "abnermoyai"
+      },
+      "2": {
+        "p2deck": "2",
+        "p1deck": "1",
+        "winner": "cantelli"
+      },
+      "3": {
+        "p2deck": "2",
+        "p1deck": "2",
+        "winner": "abnermoyai"
+      }
+    },
+    "player1": "cantelli",
+    "player2": "abnermoyai"
+  },
+  {
+    "round": 1,
+    "phase": 1,
+    "table": 5,
+    "winner": "senhorlon",
+    "games": {
+      "1": {
+        "p1deck": "1",
+        "p2deck": "2",
+        "winner": "senhorlon"
+      },
+      "2": {
+        "p1deck": "2",
+        "p2deck": "1",
+        "winner": "procurador"
+      },
+      "3": {
+        "p2deck": "2",
+        "p1deck": "2",
+        "winner": "senhorlon"
+      }
+    },
+    "player1": "senhorlon",
+    "player2": "procurador"
+  },
+  {
+    "round": 1,
+    "phase": 1,
+    "table": 6,
+    "winner": "netomarame",
+    "games": {
+      "1": {
+        "p1deck": "2",
+        "p2deck": "1",
+        "winner": "netomarame"
+      },
+      "2": {
+        "p1deck": "1",
+        "p2deck": "2",
+        "winner": "darkcate"
+      },
+      "3": {
+        "p1deck": "1",
+        "p2deck": "1",
+        "winner": "netomarame"
+      }
+    },
+    "player1": "netomarame",
+    "player2": "darkcate"
+  },
+  {
+    "round": 2,
+    "phase": 1,
+    "table": 1,
+    "winner": "senhorlon",
+    "games": {
+      "1": {
+        "winner": "rod072"
+      },
+      "2": {
+        "winner": "senhorlon"
+      },
+      "3": {
+        "winner": "senhorlon"
+      }
+    },
+    "player1": "rod072",
+    "player2": "senhorlon"
+  },
+  {
+    "round": 2,
+    "phase": 1,
+    "table": 2,
+    "winner": "netomarame",
+    "games": {
+      "1": {
+        "p1deck": "2",
+        "p2deck": "1",
+        "winner": "netomarame"
+      },
+      "2": {
+        "p1deck": "2",
+        "p2deck": "2",
+        "winner": "bruno_mcdonald"
+      },
+      "3": {
+        "p1deck": "1",
+        "p2deck": "2",
+        "winner": "netomarame"
+      }
+    },
+    "player1": "bruno_mcdonald",
+    "player2": "netomarame"
+  },
+  {
+    "round": 2,
+    "phase": 1,
+    "table": 3,
+    "winner": "abnermoyai",
+    "games": {
+      "1": {
+        "p1deck": "1",
+        "p2deck": "2",
+        "winner": "abnermoyai"
+      },
+      "2": {
+        "p1deck": "2",
+        "p2deck": "1",
+        "winner": "abnermoyai"
+      }
+    },
+    "player1": "abnermoyai",
+    "player2": "iromm"
+  },
+  {
+    "round": 2,
+    "phase": 1,
+    "table": 4,
+    "winner": "cantelli",
+    "games": {
+      "1": {
+        "p1deck": "1",
+        "p2deck": "1",
+        "winner": "cantelli"
+      },
+      "2": {
+        "p2deck": "2",
+        "p1deck": "1",
+        "winner": "cantelli"
+      }
+    },
+    "player1": "procurador",
+    "player2": "cantelli"
+  },
+  {
+    "round": 2,
+    "phase": 1,
+    "table": 5,
+    "winner": "resul",
+    "games": {
+      "1": {
+        "p2deck": "2",
+        "p1deck": "1",
+        "winner": "resul"
+      },
+      "2": {
+        "p2deck": "1",
+        "p1deck": "1",
+        "winner": "resul"
+      },
+      "3": {
+        "p2deck": "1"
+      }
+    },
+    "player1": "niev",
+    "player2": "resul"
+  },
+  {
+    "round": 2,
+    "phase": 1,
+    "table": 6,
+    "winner": "leotcgbr",
+    "games": {
+      "1": {
+        "p2deck": "2",
+        "p1deck": "1",
+        "winner": "leotcgbr"
+      },
+      "2": {
+        "p2deck": "1",
+        "p1deck": "2",
+        "winner": "leotcgbr"
+      }
+    },
+    "player1": "darkcate",
+    "player2": "leotcgbr"
+  },
+  {
+    "round": 3,
+    "phase": 1,
+    "table": 1,
+    "winner": 0,
+    "games": {
+      "1": {
+        "p2deck": "1",
+        "p1deck": "1",
+        "winner": "senhorlon"
+      },
+      "2": {
+        "p2deck": "2",
+        "p1deck": "2",
+        "winner": "netomarame"
+      }
+    },
+    "player1": "netomarame",
+    "player2": "senhorlon"
+  },
+  {
+    "round": 3,
+    "phase": 1,
+    "table": 2,
+    "winner": "abnermoyai",
+    "games": {
+      "1": {
+        "p2deck": "2",
+        "p1deck": "2",
+        "winner": "abnermoyai"
+      },
+      "2": {
+        "p1deck": "1",
+        "p2deck": "2",
+        "winner": "abnermoyai"
+      }
+    },
+    "player1": "abnermoyai",
+    "player2": "rod072"
+  },
+  {
+    "round": 3,
+    "phase": 1,
+    "table": 3,
+    "winner": "resul",
+    "games": {
+      "1": {
+        "p2deck": "2",
+        "p1deck": "1",
+        "winner": "iromm"
+      },
+      "2": {
+        "p2deck": "1",
+        "p1deck": "2",
+        "winner": "resul"
+      },
+      "3": {
+        "p2deck": "2",
+        "p1deck": "2",
+        "winner": "resul"
+      }
+    },
+    "player1": "iromm",
+    "player2": "resul"
+  },
+  {
+    "round": 3,
+    "phase": 1,
+    "table": 4,
+    "winner": "leotcgbr",
+    "games": {
+      "1": {
+        "p2deck": "1",
+        "p1deck": "1",
+        "winner": "bruno_mcdonald"
+      },
+      "2": {
+        "p2deck": "2",
+        "p1deck": "1",
+        "winner": "leotcgbr"
+      },
+      "3": {
+        "p2deck": "2",
+        "p1deck": "2",
+        "winner": "leotcgbr"
+      }
+    },
+    "player1": "leotcgbr",
+    "player2": "bruno_mcdonald"
+  },
+  {
+    "round": 3,
+    "phase": 1,
+    "table": 5,
+    "winner": "cantelli",
+    "games": {
+      "1": {
+        "p1deck": "1",
+        "p2deck": "2",
+        "winner": "cantelli"
+      },
+      "2": {
+        "p1deck": "2",
+        "p2deck": "1",
+        "winner": "darkcate"
+      },
+      "3": {
+        "p1deck": "2",
+        "p2deck": "2",
+        "winner": "cantelli"
+      }
+    },
+    "player1": "cantelli",
+    "player2": "darkcate"
+  },
+  {
+    "round": 4,
+    "phase": 2,
+    "table": 1,
+    "winner": "cantelli",
+    "games": {
+      "1": {
+        "p2deck": "1",
+        "p1deck": "1",
+        "winner": "abnermoyai"
+      },
+      "2": {
+        "p1deck": "2",
+        "p2deck": "1",
+        "winner": "cantelli"
+      },
+      "3": {
+        "p1deck": "2",
+        "p2deck": "2",
+        "winner": "cantelli"
+      }
+    },
+    "player1": "abnermoyai",
+    "player2": "cantelli"
+  },
+  {
+    "round": 4,
+    "phase": 2,
+    "table": 2,
+    "winner": "netomarame",
+    "games": {
+      "1": {
+        "p1deck": "2",
+        "p2deck": "1",
+        "winner": "netomarame"
+      },
+      "2": {
+        "p1deck": "1",
+        "p2deck": "2",
+        "winner": "netomarame"
+      }
+    },
+    "player1": "senhorlon",
+    "player2": "netomarame"
+  },
+  {
+    "round": 5,
+    "phase": 2,
+    "table": 1,
+    "winner": "netomarame",
+    "games": {
+      "1": {
+        "p2deck": "1",
+        "p1deck": "1",
+        "winner": "netomarame"
+      },
+      "2": {
+        "p1deck": "1",
+        "p2deck": "2",
+        "winner": "cantelli"
+      },
+      "3": {
+        "p1deck": "2",
+        "p2deck": "2",
+        "winner": "netomarame"
+      }
+    },
+    "player1": "cantelli",
+    "player2": "netomarame"
+  }
+]
