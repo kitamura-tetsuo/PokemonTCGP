@@ -1,0 +1,30 @@
+{
+  "id": "6afbca7fb2fccaf0272d4983",
+  "game": "POCKET",
+  "format": null,
+  "name": "Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA",
+  "date": "2026-12-11T19:00:00.000Z",
+  "players": 126,
+  "organizer": {
+    "id": 2748,
+    "name": "Aura Sphere"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 7,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
