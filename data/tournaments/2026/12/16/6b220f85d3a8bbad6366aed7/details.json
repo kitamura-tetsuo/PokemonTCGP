@@ -1,0 +1,30 @@
+{
+  "id": "6b220f85d3a8bbad6366aed7",
+  "game": "POCKET",
+  "format": null,
+  "name": "The Dark League | Pop Up Tournament | $5",
+  "date": "2026-12-16T16:00:00.000Z",
+  "players": 91,
+  "organizer": {
+    "id": 2045,
+    "name": "The Dark League"
+  },
+  "decklists": false,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 7,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
