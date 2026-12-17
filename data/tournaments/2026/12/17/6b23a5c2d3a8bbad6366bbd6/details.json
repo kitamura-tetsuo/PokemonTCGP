@@ -1,0 +1,30 @@
+{
+  "id": "6b23a5c2d3a8bbad6366bbd6",
+  "game": "POCKET",
+  "format": null,
+  "name": "\u00d8M#|Xastur:C2 FIRST CONTACT|Pop-Up|FA PRIZE",
+  "date": "2026-12-17T10:50:00.000Z",
+  "players": 43,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 5,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
