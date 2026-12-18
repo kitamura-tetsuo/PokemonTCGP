@@ -1,0 +1,30 @@
+{
+  "id": "6b226798d3a8bbad6366af7c",
+  "game": "POCKET",
+  "format": null,
+  "name": "\ud83d\udc09 NEW SET CELEBRATION!!\ufe31 $20 BEC'S WEEKLY",
+  "date": "2026-12-18T14:00:00.000Z",
+  "players": 113,
+  "organizer": {
+    "id": 2011,
+    "name": "Blazing Exeggutor Crew"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
