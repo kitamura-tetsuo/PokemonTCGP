@@ -1,0 +1,30 @@
+{
+  "id": "6b1bfcb20b0fde77631db4c8",
+  "game": "POCKET",
+  "format": "CUSTOM",
+  "name": "Yosh Tournament #32 (Rp800.000)",
+  "date": "2026-12-18T12:10:00.000Z",
+  "players": 66,
+  "organizer": {
+    "id": 1933,
+    "name": "Yosh Gaming"
+  },
+  "decklists": true,
+  "multideck": true,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 8,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "6b1bb5ce0b0fde77631db2f5",
+  "game": "POCKET",
+  "format": null,
+  "name": "Tropical Hour's Weekly #1 | 10$ + FA'S",
+  "date": "2026-12-18T18:30:00.000Z",
+  "players": 99,
+  "organizer": {
+    "id": 40,
+    "name": "Tropical Hour Events"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 7,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
