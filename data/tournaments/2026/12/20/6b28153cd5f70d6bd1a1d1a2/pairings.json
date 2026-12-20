@@ -1,0 +1,146 @@
+[
+  {
+    "round": 1,
+    "phase": 1,
+    "table": null,
+    "winner": -1,
+    "games": {},
+    "player1": "pattyd"
+  },
+  {
+    "round": 1,
+    "phase": 1,
+    "table": 1,
+    "winner": "chivo",
+    "games": {
+      "1": {
+        "winner": "chivo"
+      }
+    },
+    "player1": "adam4ana",
+    "player2": "chivo"
+  },
+  {
+    "round": 1,
+    "phase": 1,
+    "table": 2,
+    "winner": "strawberrycrepecookie",
+    "games": {
+      "1": {
+        "winner": "strawberrycrepecookie"
+      }
+    },
+    "player1": "xastur",
+    "player2": "strawberrycrepecookie"
+  },
+  {
+    "round": 1,
+    "phase": 1,
+    "table": 3,
+    "winner": "cloudypanda",
+    "games": {},
+    "player1": "cloudypanda"
+  },
+  {
+    "round": 2,
+    "phase": 1,
+    "table": 1,
+    "winner": "strawberrycrepecookie",
+    "games": {
+      "1": {
+        "winner": "strawberrycrepecookie"
+      }
+    },
+    "player1": "strawberrycrepecookie",
+    "player2": "chivo"
+  },
+  {
+    "round": 2,
+    "phase": 1,
+    "table": 2,
+    "winner": "cloudypanda",
+    "games": {
+      "1": {
+        "winner": "cloudypanda"
+      }
+    },
+    "player1": "cloudypanda",
+    "player2": "pattyd"
+  },
+  {
+    "round": 2,
+    "phase": 1,
+    "table": 3,
+    "winner": "xastur",
+    "games": {},
+    "player1": "xastur"
+  },
+  {
+    "round": 3,
+    "phase": 1,
+    "table": 1,
+    "winner": "strawberrycrepecookie",
+    "games": {
+      "1": {
+        "winner": "strawberrycrepecookie"
+      }
+    },
+    "player1": "strawberrycrepecookie",
+    "player2": "cloudypanda"
+  },
+  {
+    "round": 3,
+    "phase": 1,
+    "table": 2,
+    "winner": "chivo",
+    "games": {
+      "1": {
+        "winner": "chivo"
+      }
+    },
+    "player1": "xastur",
+    "player2": "chivo"
+  },
+  {
+    "round": 4,
+    "phase": 1,
+    "table": 1,
+    "winner": "cloudypanda",
+    "games": {
+      "1": {
+        "winner": "cloudypanda"
+      }
+    },
+    "player1": "cloudypanda",
+    "player2": "xastur"
+  },
+  {
+    "round": 4,
+    "phase": 1,
+    "table": 2,
+    "winner": "strawberrycrepecookie",
+    "games": {},
+    "player1": "strawberrycrepecookie"
+  },
+  {
+    "round": 4,
+    "phase": 1,
+    "table": 3,
+    "winner": "chivo",
+    "games": {},
+    "player1": "chivo"
+  },
+  {
+    "phase": 2,
+    "round": 5,
+    "winner": "strawberrycrepecookie",
+    "games": {
+      "1": {
+        "winner": "strawberrycrepecookie"
+      }
+    },
+    "match": "T2-1",
+    "player1": "strawberrycrepecookie",
+    "player2": "cloudypanda"
+  }
+]
