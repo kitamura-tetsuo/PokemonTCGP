@@ -1,0 +1,24 @@
+{
+  "id": "6b0cc56cada8eea1c94d5bea",
+  "game": "POCKET",
+  "format": null,
+  "name": "Women's League Pocket #22",
+  "date": "2026-12-21T00:00:00.000Z",
+  "players": 5,
+  "organizer": {
+    "id": 30,
+    "name": "The Underground"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 3,
+      "mode": "BO1"
+    }
+  ]
+}

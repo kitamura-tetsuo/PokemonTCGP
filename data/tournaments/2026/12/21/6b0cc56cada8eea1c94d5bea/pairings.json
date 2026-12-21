@@ -1,0 +1,76 @@
+[
+  {
+    "round": 1,
+    "phase": 1,
+    "table": null,
+    "winner": -1,
+    "games": {},
+    "player1": "strawberrycrepecookie"
+  },
+  {
+    "round": 1,
+    "phase": 1,
+    "table": 1,
+    "winner": "cassmoney",
+    "games": {
+      "1": {
+        "winner": "cassmoney"
+      }
+    },
+    "player1": "cassmoney",
+    "player2": "elliedark"
+  },
+  {
+    "round": 1,
+    "phase": 1,
+    "table": 2,
+    "winner": "pokeparks",
+    "games": {},
+    "player1": "celestarlight",
+    "player2": "pokeparks"
+  },
+  {
+    "round": 2,
+    "phase": 1,
+    "table": 1,
+    "winner": "pokeparks",
+    "games": {
+      "1": {
+        "winner": "pokeparks"
+      }
+    },
+    "player1": "cassmoney",
+    "player2": "pokeparks"
+  },
+  {
+    "round": 2,
+    "phase": 1,
+    "table": 2,
+    "winner": "elliedark",
+    "games": {},
+    "player1": "elliedark",
+    "player2": "celestarlight"
+  },
+  {
+    "round": 3,
+    "phase": 1,
+    "table": 1,
+    "winner": "pokeparks",
+    "games": {
+      "1": {
+        "winner": "pokeparks"
+      }
+    },
+    "player1": "pokeparks",
+    "player2": "elliedark"
+  },
+  {
+    "round": 3,
+    "phase": 1,
+    "table": 2,
+    "winner": "cassmoney",
+    "games": {},
+    "player1": "cassmoney",
+    "player2": "celestarlight"
+  }
+]

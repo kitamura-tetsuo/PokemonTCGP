@@ -1,0 +1,97 @@
+{
+  "id": "6b206562d3a8bbad63669d0e",
+  "game": "POCKET",
+  "format": "CUSTOM",
+  "name": "LEMON SQUEEZY \ud83c\udf4b 50$+OAK",
+  "date": "2026-12-20T17:30:00.000Z",
+  "players": 114,
+  "organizer": {
+    "id": 2499,
+    "name": "Icetea Hometown"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO3"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ],
+  "bannedCards": [
+    {
+      "name": "Sweet Honey",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Super Potion",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Lucky Ice Pop",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Soothing Shore",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Leftovers",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Eevee Bag",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Sitrus Berry",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Potion",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Irida",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Pok\u00e9mon Center Lady",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Lillie",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Big Malasada",
+      "set": null,
+      "number": null
+    },
+    {
+      "name": "Arceus ex",
+      "set": null,
+      "number": null
+    }
+  ]
+}
