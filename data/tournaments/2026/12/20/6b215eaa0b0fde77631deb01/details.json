@@ -1,0 +1,30 @@
+{
+  "id": "6b215eaa0b0fde77631deb01",
+  "game": "POCKET",
+  "format": null,
+  "name": "The TCGP Arena #13| Prizing \u00a315",
+  "date": "2026-12-20T10:00:00.000Z",
+  "players": 85,
+  "organizer": {
+    "id": 2320,
+    "name": "TCG Grand Trainers"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
