@@ -1,0 +1,42 @@
+{
+  "id": "6b285b22688eccc4e903e88f",
+  "game": "POCKET",
+  "format": null,
+  "name": "\u00d8M# | Xastur\u2019s Tranquility Format Season 1 Opener",
+  "date": "2026-12-21T03:00:00.000Z",
+  "players": 31,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ],
+  "bannedCards": [
+    {
+      "name": "Miraidon ex",
+      "set": "B3a",
+      "number": "19"
+    },
+    {
+      "name": "Entei ex",
+      "set": "A4a",
+      "number": "10"
+    }
+  ]
+}
