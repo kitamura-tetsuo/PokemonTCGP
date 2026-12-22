@@ -1,0 +1,30 @@
+{
+  "id": "6b2a2c7a5f0cd3586df60ed2",
+  "game": "POCKET",
+  "format": null,
+  "name": "Underground Pocket Tournament",
+  "date": "2026-12-22T11:30:00.000Z",
+  "players": 26,
+  "organizer": {
+    "id": 30,
+    "name": "The Underground"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 5,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
