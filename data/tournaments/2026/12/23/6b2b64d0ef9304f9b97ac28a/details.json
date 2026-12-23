@@ -1,0 +1,30 @@
+{
+  "id": "6b2b64d0ef9304f9b97ac28a",
+  "game": "POCKET",
+  "format": null,
+  "name": "\ud83c\udf84 \u00d8M# | Christmas 4\u00d84 \u2014 Snow Not Found \u2600\ufe0f",
+  "date": "2026-12-23T09:45:00.000Z",
+  "players": 35,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
