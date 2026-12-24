@@ -1,0 +1,30 @@
+{
+  "id": "6b2c58785f0cd3586df62751",
+  "game": "POCKET",
+  "format": null,
+  "name": "\u00d8M# | Xastur\u2019s Christmas Chaos! $20 + any Card",
+  "date": "2026-12-24T04:30:00.000Z",
+  "players": 74,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
