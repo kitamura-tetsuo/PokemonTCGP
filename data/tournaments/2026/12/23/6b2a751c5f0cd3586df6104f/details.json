@@ -1,0 +1,30 @@
+{
+  "id": "6b2a751c5f0cd3586df6104f",
+  "game": "POCKET",
+  "format": null,
+  "name": "The Breakfast Club Xmas Eve-$10 +FAS",
+  "date": "2026-12-23T17:15:00.000Z",
+  "players": 165,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 8,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
