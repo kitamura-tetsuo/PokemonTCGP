@@ -1,6 +1,23 @@
 {
   "format": 1,
   "current": {
+    "generation": "cache-fc291122ad709fe3bd7a667a675b22977e03af7896cf34865dfa30455d2f1862",
+    "files": {
+      "clusters.json": {
+        "size": 1542512,
+        "sha256": "eada4d3aaef6fa58d5470c5a215206d381e465ffc222663db3a3b8bb2c790606"
+      },
+      "daily_exact_stats.pkl.gz": {
+        "size": 1956061,
+        "sha256": "a9973c3f5121a54270934c90ba738533dfc6c0c788f1b36ce8312ed1c9640f15"
+      },
+      "stats.db": {
+        "size": 37085184,
+        "sha256": "667d758e66771060c2239f9d8d95b39d420840102095f83f87cd91b41df8bf56"
+      }
+    }
+  },
+  "previous": {
     "generation": "cache-42427b0f23ae9c3f6b105d217998e3975d4672cd83f2f5687dc39f53b07822a7",
     "files": {
       "clusters.json": {
@@ -14,23 +31,6 @@
       "stats.db": {
         "size": 36954112,
         "sha256": "32ff2378f46c309ec5c1f59817537acdce45f08f89c4ceb50b57587700f1802d"
-      }
-    }
-  },
-  "previous": {
-    "generation": "cache-600e213cd43c37cc78ee232c07f282c0fdb0f76a562ba6643b7a7d7c6b6a4cc2",
-    "files": {
-      "clusters.json": {
-        "size": 1536355,
-        "sha256": "f2001bcee7fae0392046151b4df40c60a340a3bbd8fea7132de1f388d7353f45"
-      },
-      "daily_exact_stats.pkl.gz": {
-        "size": 1941275,
-        "sha256": "b021a97e287a07a11a527e9b77d168fe5a1d5fe6293629d4e3290a7e7469e237"
-      },
-      "stats.db": {
-        "size": 36929536,
-        "sha256": "a7589ac1733957a426396724df1b06c3722292260e99f1f2ab7bc504e5574e5f"
       }
     }
   }

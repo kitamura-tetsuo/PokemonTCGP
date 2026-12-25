@@ -1,0 +1,30 @@
+{
+  "id": "6b289802d5f70d6bd1a1d8d7",
+  "game": "POCKET",
+  "format": null,
+  "name": "Underground Pocket Xmas Eve Tourney | $100 USD",
+  "date": "2026-12-24T23:15:00.000Z",
+  "players": 211,
+  "organizer": {
+    "id": 30,
+    "name": "The Underground"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 8,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
