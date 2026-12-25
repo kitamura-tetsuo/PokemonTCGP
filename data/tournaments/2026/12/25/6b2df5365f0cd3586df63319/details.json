@@ -1,0 +1,30 @@
+{
+  "id": "6b2df5365f0cd3586df63319",
+  "game": "POCKET",
+  "format": null,
+  "name": "Xastur\u2019s Merry Christmas Pt. 1 \ud83c\udf84 Top 3 Win Cards!",
+  "date": "2026-12-25T09:05:00.000Z",
+  "players": 57,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 5,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
