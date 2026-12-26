@@ -1,0 +1,30 @@
+{
+  "id": "6b2ed7281778cf2281e82d31",
+  "game": "POCKET",
+  "format": null,
+  "name": "Xastur\u2019s Merry X-Mass\ud83c\udf84Pt 2 $5+Top 8 Win Card",
+  "date": "2026-12-26T03:30:00.000Z",
+  "players": 99,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 7,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}

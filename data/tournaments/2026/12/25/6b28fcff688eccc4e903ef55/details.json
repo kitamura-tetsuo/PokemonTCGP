@@ -1,0 +1,62 @@
+{
+  "id": "6b28fcff688eccc4e903ef55",
+  "game": "POCKET",
+  "format": "CUSTOM",
+  "name": "Yosh Tournament #33 (Rp500.000)",
+  "date": "2026-12-25T12:05:00.000Z",
+  "players": 94,
+  "organizer": {
+    "id": 1933,
+    "name": "Yosh Gaming"
+  },
+  "decklists": true,
+  "multideck": true,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 8,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ],
+  "bannedCards": [
+    {
+      "name": "Hydreigon",
+      "set": "B1",
+      "number": "157"
+    },
+    {
+      "name": "Darkrai",
+      "set": "B2b",
+      "number": "40"
+    },
+    {
+      "name": "Darkrai",
+      "set": "B4b",
+      "number": "144"
+    },
+    {
+      "name": "Umbreon",
+      "set": "C1",
+      "number": "84"
+    },
+    {
+      "name": "Raboot",
+      "set": "C1",
+      "number": "23"
+    },
+    {
+      "name": "Garchomp",
+      "set": "B4a",
+      "number": "54"
+    }
+  ]
+}
