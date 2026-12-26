@@ -1,0 +1,30 @@
+{
+  "id": "6b1bc1960b0fde77631db34e",
+  "game": "POCKET",
+  "format": null,
+  "name": "Tropical Hour's Weekly #2: Christmas Bash | 20$",
+  "date": "2026-12-25T18:45:00.000Z",
+  "players": 162,
+  "organizer": {
+    "id": 40,
+    "name": "Tropical Hour Events"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
