@@ -1,0 +1,30 @@
+{
+  "id": "6b2acfecef9304f9b97abbaa",
+  "game": "POCKET",
+  "format": null,
+  "name": "The TCGP Arena Birthday Tournament #14|Prizing:\u00a350",
+  "date": "2026-12-27T17:00:00.000Z",
+  "players": 171,
+  "organizer": {
+    "id": 2320,
+    "name": "TCG Grand Trainers"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 7,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}

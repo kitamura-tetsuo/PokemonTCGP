@@ -1,0 +1,31 @@
+{
+  "id": "6b295d995f0cd3586df6039b",
+  "game": "POCKET",
+  "format": null,
+  "name": "PMPT #55 - DUAL DECK LEGENDS!!! | $100 USD",
+  "date": "2026-12-26T17:00:00.000Z",
+  "players": 298,
+  "organizer": {
+    "id": 13,
+    "name": "PocketMads",
+    "logo": "https://limitlesstcg.s3.us-east-2.amazonaws.com/lotp/uploads/profile-pictures/zlbz0tem9v0x4kf1"
+  },
+  "decklists": true,
+  "multideck": true,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 7,
+      "mode": "BO3"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
