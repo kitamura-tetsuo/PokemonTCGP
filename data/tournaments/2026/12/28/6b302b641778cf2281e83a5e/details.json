@@ -1,0 +1,30 @@
+{
+  "id": "6b302b641778cf2281e83a5e",
+  "game": "POCKET",
+  "format": null,
+  "name": "The Breakfast Club Late Night SP By Vader-FAs",
+  "date": "2026-12-28T02:30:00.000Z",
+  "players": 62,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
