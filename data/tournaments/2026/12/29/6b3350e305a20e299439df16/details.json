@@ -1,0 +1,30 @@
+{
+  "id": "6b3350e305a20e299439df16",
+  "game": "POCKET",
+  "format": null,
+  "name": "Xastur\u2019s Dead B4 Breakfast \ud83d\ude35\ud83e\udd5e \u2620\ufe0f Win Any FA+",
+  "date": "2026-12-29T11:15:00.000Z",
+  "players": 60,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}

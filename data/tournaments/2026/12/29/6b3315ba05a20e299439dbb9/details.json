@@ -1,0 +1,30 @@
+{
+  "id": "6b3315ba05a20e299439dbb9",
+  "game": "POCKET",
+  "format": null,
+  "name": "DR KELP\u2019S CHUM BUCKET POP UP",
+  "date": "2026-12-29T14:50:00.000Z",
+  "players": 74,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}

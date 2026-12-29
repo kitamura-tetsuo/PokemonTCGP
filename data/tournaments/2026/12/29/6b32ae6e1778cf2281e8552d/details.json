@@ -1,0 +1,30 @@
+{
+  "id": "6b32ae6e1778cf2281e8552d",
+  "game": "POCKET",
+  "format": null,
+  "name": "The Breakfast Club Nightly-FA",
+  "date": "2026-12-29T01:30:00.000Z",
+  "players": 73,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": true,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
