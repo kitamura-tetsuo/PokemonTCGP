@@ -1,0 +1,30 @@
+{
+  "id": "6b319ce205a20e299439c80d",
+  "game": "POCKET",
+  "format": null,
+  "name": "The Breakfast Club Early Morning Clash-FA+",
+  "date": "2026-12-28T16:15:00.000Z",
+  "players": 105,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 7,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}

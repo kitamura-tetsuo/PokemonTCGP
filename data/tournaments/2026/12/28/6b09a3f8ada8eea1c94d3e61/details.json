@@ -1,0 +1,30 @@
+{
+  "id": "6b09a3f8ada8eea1c94d3e61",
+  "game": "POCKET",
+  "format": null,
+  "name": "Underground Pocket Charity Tourney | 1st Place FA",
+  "date": "2026-12-28T19:00:00.000Z",
+  "players": 69,
+  "organizer": {
+    "id": 30,
+    "name": "The Underground"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
