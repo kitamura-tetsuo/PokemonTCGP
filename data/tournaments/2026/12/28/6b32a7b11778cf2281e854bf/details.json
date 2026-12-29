@@ -1,0 +1,30 @@
+{
+  "id": "6b32a7b11778cf2281e854bf",
+  "game": "POCKET",
+  "format": null,
+  "name": "Dark League Pop Up",
+  "date": "2026-12-28T21:30:00.000Z",
+  "players": 52,
+  "organizer": {
+    "id": 2045,
+    "name": "The Dark League"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
