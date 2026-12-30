@@ -1,0 +1,35 @@
+{
+  "id": "6b33ce7e1778cf2281e861c4",
+  "game": "POCKET",
+  "format": "NOEX",
+  "name": "\u2727\u2740\ud83c\udf38Gym Leader Challenge #1(FA Prize)\ud83c\udf38\u2740\u2727",
+  "date": "2026-12-29T22:50:00.000Z",
+  "players": 21,
+  "organizer": {
+    "id": 2785,
+    "name": "Flutter Festival"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 5,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ],
+  "specialRules": [
+    "1PRIZE",
+    "MONOTYPE",
+    "SINGLETON_NAME"
+  ]
+}

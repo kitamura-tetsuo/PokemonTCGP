@@ -1,0 +1,30 @@
+{
+  "id": "6b340a5a1778cf2281e864e0",
+  "game": "POCKET",
+  "format": null,
+  "name": "The Breakfast Club Evening Bash",
+  "date": "2026-12-30T01:00:00.000Z",
+  "players": 52,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
