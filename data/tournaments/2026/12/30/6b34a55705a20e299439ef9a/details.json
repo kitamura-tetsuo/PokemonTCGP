@@ -1,0 +1,30 @@
+{
+  "id": "6b34a55705a20e299439ef9a",
+  "game": "POCKET",
+  "format": null,
+  "name": "TBC | Xastur\u2019s Continental Cup #01 of 16 \u2694\ufe0f FA+",
+  "date": "2026-12-30T10:35:00.000Z",
+  "players": 56,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
