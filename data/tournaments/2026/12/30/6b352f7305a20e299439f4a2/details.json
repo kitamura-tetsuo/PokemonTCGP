@@ -1,0 +1,30 @@
+{
+  "id": "6b352f7305a20e299439f4a2",
+  "game": "POCKET",
+  "format": null,
+  "name": "Xastur\u2019s End of the Year as We Know It Pt. 1 \ud83c\udf8a $5",
+  "date": "2026-12-30T20:15:00.000Z",
+  "players": 101,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": true,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 7,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}

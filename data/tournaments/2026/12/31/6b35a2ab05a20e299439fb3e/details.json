@@ -1,0 +1,67 @@
+{
+  "id": "6b35a2ab05a20e299439fb3e",
+  "game": "POCKET",
+  "format": null,
+  "name": "\u00d8M# | Xastur\u2019s Tranquility S1 #03 |ANY FA PRIZE",
+  "date": "2026-12-31T03:05:00.000Z",
+  "players": 47,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ],
+  "bannedCards": [
+    {
+      "name": "Miraidon ex",
+      "set": "B3a",
+      "number": "19"
+    },
+    {
+      "name": "Entei ex",
+      "set": "A4a",
+      "number": "10"
+    },
+    {
+      "name": "Lucky Ice Pop",
+      "set": "B2",
+      "number": "145"
+    },
+    {
+      "name": "Oricorio (Safeguard)",
+      "set": "A3",
+      "number": "66"
+    },
+    {
+      "name": "Igglybuff",
+      "set": "A4a",
+      "number": "59"
+    },
+    {
+      "name": "Mega Altaria ex",
+      "set": "B1",
+      "number": "102"
+    },
+    {
+      "name": "Mega Diancie ex",
+      "set": "B3b",
+      "number": "32"
+    }
+  ]
+}
