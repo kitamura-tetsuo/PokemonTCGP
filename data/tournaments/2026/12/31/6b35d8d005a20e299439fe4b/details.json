@@ -1,0 +1,30 @@
+{
+  "id": "6b35d8d005a20e299439fe4b",
+  "game": "POCKET",
+  "format": null,
+  "name": "The Breakfast Club New Years Eve AM-$5+",
+  "date": "2026-12-31T15:30:00.000Z",
+  "players": 110,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 7,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}

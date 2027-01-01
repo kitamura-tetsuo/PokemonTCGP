@@ -1,0 +1,30 @@
+{
+  "id": "6b2ade02ef9304f9b97abc46",
+  "game": "POCKET",
+  "format": null,
+  "name": "Underground Pocket New Years Eve Tourney | $50 USD",
+  "date": "2026-12-31T19:15:00.000Z",
+  "players": 198,
+  "organizer": {
+    "id": 30,
+    "name": "The Underground"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 8,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
