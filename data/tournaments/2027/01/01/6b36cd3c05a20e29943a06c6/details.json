@@ -1,0 +1,30 @@
+{
+  "id": "6b36cd3c05a20e29943a06c6",
+  "game": "POCKET",
+  "format": null,
+  "name": "Xastur's End of the Year as We Know It Pt. 2\ud83e\udd73$10",
+  "date": "2027-01-01T08:10:00.000Z",
+  "players": 65,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": true,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 7,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
