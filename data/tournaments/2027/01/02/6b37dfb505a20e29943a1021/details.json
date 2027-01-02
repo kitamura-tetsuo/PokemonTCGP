@@ -1,0 +1,46 @@
+{
+  "id": "6b37dfb505a20e29943a1021",
+  "game": "POCKET",
+  "format": "NOEX",
+  "name": "\u2727\u2740\ud83c\udf38Gym Leader Challenge #2(FA Prize)\ud83c\udf38\u2740\u2727",
+  "date": "2027-01-02T00:48:00.000Z",
+  "players": 21,
+  "organizer": {
+    "id": 2785,
+    "name": "Flutter Festival"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 5,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ],
+  "bannedCards": [
+    {
+      "name": "Hydreigon",
+      "set": "B1",
+      "number": "157"
+    },
+    {
+      "name": "Zarude",
+      "set": "B3",
+      "number": "114"
+    }
+  ],
+  "specialRules": [
+    "1PRIZE",
+    "SINGLETON_NAME"
+  ]
+}
