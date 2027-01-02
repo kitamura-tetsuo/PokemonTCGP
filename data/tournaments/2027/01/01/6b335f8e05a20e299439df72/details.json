@@ -1,0 +1,62 @@
+{
+  "id": "6b335f8e05a20e299439df72",
+  "game": "POCKET",
+  "format": "CUSTOM",
+  "name": "Yosh Tournament #34 (Rp 1.500.000)",
+  "date": "2027-01-01T12:00:00.000Z",
+  "players": 88,
+  "organizer": {
+    "id": 1933,
+    "name": "Yosh Gaming"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 8,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ],
+  "bannedCards": [
+    {
+      "name": "Hydreigon",
+      "set": "B1",
+      "number": "157"
+    },
+    {
+      "name": "Darkrai",
+      "set": "B2b",
+      "number": "40"
+    },
+    {
+      "name": "Darkrai",
+      "set": "B4b",
+      "number": "144"
+    },
+    {
+      "name": "Umbreon",
+      "set": "C1",
+      "number": "84"
+    },
+    {
+      "name": "Raboot",
+      "set": "C1",
+      "number": "23"
+    },
+    {
+      "name": "Garchomp",
+      "set": "B4a",
+      "number": "54"
+    }
+  ]
+}
