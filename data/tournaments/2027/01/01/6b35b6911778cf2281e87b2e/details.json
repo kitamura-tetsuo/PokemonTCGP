@@ -1,0 +1,36 @@
+{
+  "id": "6b35b6911778cf2281e87b2e",
+  "game": "POCKET",
+  "format": null,
+  "name": "26Sendoff || $16.18 and 2 FA CYRUS",
+  "date": "2027-01-01T04:13:00.000Z",
+  "players": 90,
+  "organizer": {
+    "id": 2522,
+    "name": "TCGold"
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 5,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_ELIMINATION",
+      "rounds": 4,
+      "mode": "BO3"
+    },
+    {
+      "phase": 3,
+      "type": "SINGLE_ELIMINATION",
+      "rounds": 1,
+      "mode": "BO5"
+    }
+  ]
+}

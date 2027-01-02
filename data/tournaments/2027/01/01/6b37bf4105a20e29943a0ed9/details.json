@@ -1,0 +1,30 @@
+{
+  "id": "6b37bf4105a20e29943a0ed9",
+  "game": "POCKET",
+  "format": null,
+  "name": "The Breakfast Club New Years Day Chunk",
+  "date": "2027-01-01T19:45:00.000Z",
+  "players": 73,
+  "organizer": {
+    "id": 2461,
+    "name": "VoidPocket Circuit "
+  },
+  "decklists": true,
+  "multideck": false,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 6,
+      "mode": "BO1"
+    },
+    {
+      "phase": 2,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
+}
